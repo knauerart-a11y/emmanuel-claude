@@ -10,7 +10,8 @@ class TestGreeting(unittest.TestCase):
     def test_afternoon(self):
         self.assertEqual(greeting("Ada", 14), "Good afternoon, Ada!")
 
-    # evening case is not covered yet
+    def test_evening(self):
+        self.assertEqual(greeting("Ada", 20), "Good evening, Ada!")
 
 
 if __name__ == "__main__":
